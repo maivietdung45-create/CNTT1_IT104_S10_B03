@@ -23,28 +23,28 @@ h3 {
 
 .site-header {
   display: flex;
-  flex-wrap: wrap;
   justify-content: space-between;
-  align-items: center;
-  gap: 16px;
+  flex-wrap: wrap;
   padding: 16px 24px;
-  border-bottom: 1px solid #d3dde6;
   background-color: #ffffff;
+  gap: 16px;
+  border-bottom:  1px solid #d3dde6;
+  align-items: center;
 }
 
 .logo {
-  font-family: 'Quicksand', Arial, sans-serif;
+  font-family: "Quicksand", Arial, sans-serif;
   font-size: 1.5rem;
-  text-decoration: none;
   font-weight: 700;
   color: #1f5f8b;
+  text-decoration: none;
 }
 
 .main-nav ul {
   display: flex;
   gap: 16px;
-  margin: 0;
-  padding: 0;
+  padding: 0px;
+  margin: 0px;
   list-style: none;
 }
 
@@ -55,14 +55,18 @@ h3 {
 }
 
 .shop-tools {
+  font-weight: 700;
+  justify-content: space-between;
+  gap: 16px;
   display: flex;
   flex-wrap: wrap;
-  gap: 16px;
   align-items: center;
 }
 
 .search-form {
   display: flex;
+  border-radius: 20px;
+  text-decoration: none;
   align-items: center;
   gap: 8px;
 }
@@ -75,4 +79,3 @@ h3 {
   color: #1c2a36;
   background-color: #ffd23f;
 }
-
